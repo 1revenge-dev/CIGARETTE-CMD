@@ -117,3 +117,6 @@ Choose a license before publishing this repository. Make sure the artwork and ge
 ---
 
 **Built with Python. Rendered in the terminal. Inspired by cinematic pixel art.**
+
+Completely made by AI i don't claim i made this myself
+
